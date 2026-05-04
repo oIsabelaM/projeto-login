@@ -10,6 +10,6 @@ mensagem.textContent = "Preencha todos os campos!";
 mensagem.style.color = "#03dac6";
 mensagem.textContent = "Login realizado com sucesso!";
 } else {
-mensagem.textContent = "Usuário ou senha incorretos.";
+mensagem.textContent = "Usuário ou senha incorretos."; //validação de login
 }
 });
